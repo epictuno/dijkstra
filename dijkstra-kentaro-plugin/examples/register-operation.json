@@ -1,0 +1,18 @@
+{
+  "name": "dijkstra",
+  "description": "Computes shortest paths in a directed weighted graph",
+  "dockerImage": "dijkstra",
+  "params": [
+    {
+      "name": "--graph",
+      "type": "DATASET",
+      "required": true
+    },
+    {
+      "name": "--source",
+      "type": "STRING",
+      "required": true
+    }
+  ],
+  "labels": ["graph", "shortest-path"]
+}

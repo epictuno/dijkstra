@@ -1,0 +1,14 @@
+name: Dijkstra
+version: 1.0.0
+inputs:
+  - name: --graph
+    type: dataset
+    required: true
+  - name: --source
+    type: string
+    default: "A"
+    required: false
+  - name: --indent
+    type: numeric
+    default: "2"
+    required: false

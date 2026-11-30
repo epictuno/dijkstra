@@ -1,0 +1,39 @@
+{
+  "name": "@kaizten/dijkstra-kentaro-plugin",
+  "version": "1.0.0",
+  "description": "Kentaro visualization plugin for Dijkstra operation results.",
+  "type": "module",
+  "main": "./dist/main.js",
+  "module": "./dist/main.js",
+  "license": "UNLICENSED",
+  "exports": {
+    ".": {
+      "import": "./dist/main.js",
+      "default": "./dist/main.js"
+    }
+  },
+  "types": "./dist/main.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepack": "yarn build"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vue": "^3.5.46"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/",
+    "access": "restricted"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "packageManager": "yarn@1.22.22"
+}

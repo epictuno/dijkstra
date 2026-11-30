@@ -6,5 +6,6 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 WORKDIR /app
 
 COPY dijkstra.py /app/dijkstra.py
+COPY MANIFEST.yml /manifest.yml
 
 ENTRYPOINT ["python", "/app/dijkstra.py"]

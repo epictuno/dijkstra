@@ -168,7 +168,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Run Dijkstra's algorithm on a JSON adjacency graph loaded from a URI."
     )
-    parser.add_argument("graph_uri", help="Graph URI or local path to a JSON adjacency graph")
+    parser.add_argument("--graph", required=True, help="File path or URI to a JSON adjacency graph")
     parser.add_argument("--source", required=True, help="Source node identifier")
     parser.add_argument(
         "--indent",
@@ -184,7 +184,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     try:
-        result = run(args.graph_uri, args.source)
+        result = run(args.graph, args.source)
     except DijkstraError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
